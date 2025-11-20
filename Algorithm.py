@@ -1,5 +1,7 @@
 import numpy as np
 import matplotlib.pyplot as plt
+import matplotlib
+matplotlib.use('Agg')  # Use a non-interactive backend
 from sklearn.datasets import make_blobs # to create data set using make_blobs
 
 # getting sample data 
@@ -114,3 +116,4 @@ for i in clusters:
     plt.scatter(c[0], c[1], marker="^", s=200, edgecolor="k")
 plt.grid(True)
 plt.show()
+plt.savefig('kmeans_plot.png')
